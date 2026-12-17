@@ -2,7 +2,8 @@ import axios, { AxiosError, InternalAxiosRequestConfig } from 'axios';
 import type { User } from '@/types';
 
 const API_BASE_URL =
-  process.env.NEXT_PUBLIC_API_BASE_URL || 'http://localhost:5000/api/v1';
+  process.env.NEXT_PUBLIC_API_BASE_URL || 'https://lupus-care-api.onrender.com/api/v1';
+// 'http://localhost:5000/api/v1';
 
 const ACCESS_TOKEN_KEY = 'lupus_admin_access_token';
 const REFRESH_TOKEN_KEY = 'lupus_admin_refresh_token';
